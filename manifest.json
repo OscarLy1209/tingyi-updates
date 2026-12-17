@@ -1,0 +1,10 @@
+{
+  "version": "1.1.4",
+  "notes": "设置里加入软件更新，并写入 GitHub 更新地址。",
+  "program": {
+    "url": "https://raw.githubusercontent.com/OscarLy1209/tingyi-updates/main/tingyi-1.1.4-program.zip",
+    "sha256": "551f29cfdc9bea29964143f80ec063b754e64987f6197c60882511adf17a8ae5",
+    "size": 2603242,
+    "requiresRuntime": "1.1.4"
+  }
+}
